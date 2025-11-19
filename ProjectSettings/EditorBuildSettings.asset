@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/MarsScene.unity
+    guid: ac46ff32cd9df7d4ca67fd45d9721207
+  - enabled: 1
+    path: Assets/Scenes/MercuryScene.unity
+    guid: 713c5d83504d8264e9ec955ecb8c0a40
+  - enabled: 1
+    path: Assets/Scenes/EarthScene.unity
+    guid: acfbf4b8cf9c88f4c88d7b102bcf1f81
+  - enabled: 1
+    path: Assets/Scenes/jupiterScene.unity
+    guid: 8e6ce2ef210a0d943a8c3a9291583d4c
+  - enabled: 1
+    path: Assets/Scenes/NeptuneScene.unity
+    guid: e54ddec00e6c0574a96c47062f99b292
+  - enabled: 1
+    path: Assets/Scenes/SaturnScene.unity
+    guid: 6586407c5812c404cbe8892e10232ac3
+  - enabled: 1
+    path: Assets/Scenes/uranusScene.unity
+    guid: 92fe927bcb9b0ef42931daab6c3fe434
+  - enabled: 1
+    path: Assets/Scenes/VenusScene.unity
+    guid: d090327d5f31bae46a88cfd30d5e0c94
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 89bb22135712f7249b6b31061d4fde87, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: ed62302ca0abfab4eaa8f0c6ec11771f, type: 2}
